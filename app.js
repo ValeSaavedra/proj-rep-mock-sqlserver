@@ -14,8 +14,6 @@ const reportes = require("./routes/reportes");
 var app = express();
 
 // view engine setup
-app.set("views", path.join(__dirname, "views"));
-app.set("view engine", "jade");
 
 app.use(cors({ origin: true }));
 app.use(logger("dev"));
